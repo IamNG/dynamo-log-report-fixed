@@ -1,0 +1,7 @@
+jobs/
+__pycache__/
+.pytest_cache/
+*.pyc
+oracle-run.txt
+nop-run.txt
+report.json
